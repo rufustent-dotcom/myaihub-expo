@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "MyAIHub",
+    "slug": "myaihub",
+    "version": "1.0.0",
+    "scheme": "myaihub",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.myaihub.app"
+    },
+    "android": {
+      "package": "com.myaihub.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

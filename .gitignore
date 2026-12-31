@@ -1,0 +1,9 @@
+node_modules/
+server/node_modules/
+.expo/
+dist/
+.env
+server/.env
+*.log
+.DS_Store
+expo-env.d.ts
